@@ -35,6 +35,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="pt-BR" className="dark">
+      <head>
+        <script async src="https://tempi.newangle.com.br/embed.js" data-texto="Converse com o Tempi" data-cor="#ff6412" />
+      </head>
       <body className={`${geistSans.variable} ${geistMono.variable}`}>{children}</body>
     </html>
   );
